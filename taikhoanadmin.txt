@@ -1,0 +1,9 @@
+login admin ở localhost:1000/Sneaker_Store/admin/
+Tài khoản Admin:
+email: admin@gmail.com
+password: admin
+
+tài khoản demo user:
+email:taikhoanuser@gmail.com
+password:123456
+
